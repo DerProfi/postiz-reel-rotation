@@ -101,8 +101,8 @@ services:
       POSTIZ_API_URL: 'http://postiz:5000/api/public/v1'
       POSTIZ_API_KEY: ${POSTIZ_API_KEY:-}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
-      SLOTS: '12:00,18:00'
-      TIMEZONE: 'Europe/Berlin'
+      SLOTS: ${SLOTS:-12:00,18:00}
+      TIMEZONE: ${TIMEZONE:-Europe/Berlin}
       GRADUATION_STRATEGY: 'MANUAL'
       CAPTION_VARIANTS: 4
       LOOKAHEAD_HOURS: 36
